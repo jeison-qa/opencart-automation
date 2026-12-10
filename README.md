@@ -118,6 +118,12 @@ Para ejecutar Chrome en modo headless:
 
 Si la ejecución finaliza correctamente, Gradle mostrará `BUILD SUCCESSFUL`.
 
+## Evidencia del reporte
+
+La siguiente captura corresponde al resumen de una ejecución de Serenity BDD. En ella se observa el resultado registrado para el escenario automatizado.
+
+![Reporte de Serenity BDD](docs/images/serenity-report.jpg)
+
 ## Reporte de pruebas con Serenity BDD
 
 Al finalizar la ejecución se genera un reporte HTML en:
